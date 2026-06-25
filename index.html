@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- GSAP برای انیمیشن‌های نرم -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css">
+
+</head>
+
+<body>
+    <header class="header">
+        <section class="header-container">
+            <div class="container-left-sec-menu-item-header-github">
+                <ul class="list-menu-item">
+                    <li class="list-item">
+                        <svg height="32" aria-hidden="true" data-component="Octicon" viewBox="0 0 24 24" version="1.1"
+                            width="32" data-view-component="true" class="octicon octicon-mark-github">
+                            <path
+                                d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943">
+                            </path>
+                        </svg>
+                    </li>
+                    <li class="list-item" data-category="Platform">
+                        <div class="list-item">
+                            <h3>Platform</h3>
+                            <i class="bi bi-arrow-down-short"></i>
+                        </div>
+                        <div class="answer" id="Platform">
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>AI CODE CREATION
+                                    </h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">GitHub Copilot</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">GitHub Copilot app</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">MCP Register</a></h3>
+                                </li>
+                            </ul>
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>DEVELOPER WORKFLOWS</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Actions</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">CodeSpaces</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Issues</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Code Review</a></h3>
+                                </li>
+                            </ul>
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>APPLICATION SECURITY</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">GitHub Advanced Security</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Code Security</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Secret Protection</a></h3>
+                                </li>
+                            </ul>
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>EXPLORE</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Why GitHub</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Documentation</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Blog</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Changelog</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">MarketPlace</a></h3>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="list-item" data-category="Solutions">
+                        <div class="list-item">
+                            <h3>Solutions</h3>
+                            <i class="bi bi-arrow-down-short"></i>
+                        </div>
+                        <div class="answer" id="Solutions">
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>BY COMPANY SIZE</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Enterprise</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Small and Medium Teams</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Startups</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Nonprofits</a></h3>
+                                </li>
+                            </ul>
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>BY USE CASE</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">App Modernisation</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">DevSecOps</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">DevOps</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">CI/CD</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">View All Cases ></a></h3>
+                                </li>
+                            </ul>
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>BY INDUSTRY</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3>HealthCare</h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3>Financial services</h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3>Manufacturing</h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3>Goverment</h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">View all Industry ></a></h3>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="list-item" data-category="Resources">
+                        <div class="list-item">
+                            <h3>Resources</h3>
+                            <i class="bi bi-arrow-down-short"></i>
+                        </div>
+
+                        <div class="answer" id="Resources">
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>EXPLORE BY TOPIC
+                                    </h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">AI</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Software Development</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">DevOps</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Security</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">View all topices > </a></h3>
+                                </li>
+                            </ul>
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>EXPLORE BY TYPE</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Customer stories</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Event & webinars</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Ebooks & reports</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Business insights</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">GitHub Skills</a></h3>
+                                </li>
+                            </ul>
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>SUPPORT & SERVICES</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Documentation</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Customer support</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Community forum</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Trust center</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Partners</a></h3>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="list-item" data-category="Open Source">
+                        <div class="list-item">
+                            <h3>Open Source</h3>
+                            <i class="bi bi-arrow-down-short"></i>
+                        </div>
+
+                        <div class="answer" id="Open Source">
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>Community</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">GitHub Sponsors</a></h3>
+                                </li>
+                            </ul>
+                            <ul class="platform-ul-DEVELOPER-WORKFLOWS">
+                                <li class="platform-list-item">
+                                    <h4>Programs</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Security Lab</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Maintainer Community</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Accelerato</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">GitHub Stars</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Archive Program</a></h3>
+                                </li>
+                            </ul>
+                            <ul class="platform-ul-APPLICATION-SECURITY">
+                                <li class="platform-list-item">
+                                    <h4>Repositories</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Topics</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Trending</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Collections</a></h3>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="list-item" data-category="Enterprise">
+                        <div class="list-item">
+                            <h3>Enterprise</h3>
+                            <i class="bi bi-arrow-down-short"></i>
+                        </div>
+
+                        <div class="answer" id="Enterprise">
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>ENTERPRISE SOLUTIONS</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Enterprise platform</a></h3>
+                                </li>
+                            </ul>
+                            <ul class="justify-list-item">
+                                <li class="platform-list-item">
+                                    <h4>AVAILABLE ADD-ONS</h4>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">GitHub Advanced Security</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Copilot for Business</a></h3>
+                                </li>
+                                <li class="platform-list-item">
+                                    <h3><a href="">Premium Support</a></h3>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="list-item" data-category="Pricing">
+                        <h3><a href="" style="color: white;">Pricing</a></h3>
+                    </li>
+                </ul>
+            </div>
+            <div class="container-right-sec-menu-item-header-gifhub">
+                <input type="text" placeholder="search..." id="search-btn" class="search-btn">
+                <div class="container-login-register-btn">
+                    <a href="signin" class="signin-btn"><button>Sign in</button></a>
+                    <a href="signup" class="signup-btn"><button>Sign up</button></a>
+                </div>
+            </div>
+        </section>
+        <section class="header-container-mobile">
+            <div class="container-left-sec-menu-item-header-github-mobile">
+                <ul class="list-menu-item-mobile">
+                    <li class="list-item-mobile">
+                        <div class="open-icone-menu">
+                            <button id="open-list-menu">
+                                <i class="bi bi-list"></i>
+                                <i class="bi bi-x-lg" style="display: none;"></i>
+                            </button>
+                        </div>
+                        <div class="mobile-menu-opened">
+                            <div class="mobile-menu-list">
+                                <div class="mobile-item">
+                                    <a href="">
+                                        <h2>Platform</h2>
+                                        <i class="bi bi-arrow-right-short"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mobile-menu-list">
+                                <div class="mobile-item">
+                                    <a href="">
+                                        <h2>Solutions</h2>
+                                        <i class="bi bi-arrow-right-short"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mobile-menu-list">
+                                <div class="mobile-item">
+                                    <a href="">
+                                        <h2>Resources</h2>
+                                        <i class="bi bi-arrow-right-short"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mobile-menu-list">
+                                <div class="mobile-item">
+                                    <a href="">
+                                        <h2>Open Source</h2>
+                                        <i class="bi bi-arrow-right-short"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mobile-menu-list">
+                                <div class="mobile-item">
+                                    <a href="">
+                                        <h2>Enterprise</h2>
+                                        <i class="bi bi-arrow-right-short"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mobile-menu-list">
+                                <div class="mobile-item">
+                                    <a href="">
+                                        <h2>Pricing</h2>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mobile-menu-list">
+                                <div class="mobile-item">
+                                    <input type="text" placeholder="search..." id="search-btn"
+                                        class="search-btn-mobile">
+                                    <a href="signup" class="signup-btn"><button>Sign up</button></a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="list-item-mobile">
+                        <svg height="32" aria-hidden="true" data-component="Octicon" viewBox="0 0 24 24" version="1.1"
+                            width="32" data-view-component="true" class="octicon octicon-mark-github">
+                            <path
+                                d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943">
+                            </path>
+                        </svg>
+                    </li>
+                    <li class="list-item-mobile">
+                        <div class="item-signin-btn">
+                            <a href="signin" class="signin-btn"><button>Sign in</button></a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="hero-sec">
+            <div class="info-about-github">
+                <div class="sec-information-github">
+                    <h1>The future of building happens together</h1>
+                    <h2>Tools and trends evolve, but collaboration endures. With GitHub, developers, agents, and code
+                        come
+                        together on one platform.</h2>
+                </div>
+                <div class="sec-register-user">
+                    <div class="btn-input-register">
+                        <input type="text" placeholder="Enter Your email" id="signup-email-for-github"
+                            class="signup-email-for-github">
+                        <a href="" class="btn-signup"><button>Sign up for GitHub</button></a>
+                    </div>
+                    <a href="" class="btn-signin"><button>Try GitHub Copilot</button></a>
+                </div>
+            </div>
+            <div class="hero-sec-video-btns-act">
+                <article class="article-switch-video-btns">
+                    <div class="video-or-img-content">
+                        <div class="img-or-video-content-load-hero-sec active-video-img" id="Code">
+                            <div class="bg">
+                                <div class="justify-element-to-center">
+                                    <video src="./img/code-1_desktop-6d44c7cb53b4aebb.mp4" autoplay="true"
+                                        class="video"></video>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-or-video-content-load-hero-sec" id="Plan">
+                            <div class="bg">
+                                <div class="justify-element-to-center">
+                                    <img src="./img/plan-1_desktop-e49659fa131d866e.webp" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-or-video-content-load-hero-sec" id="Collaborate">
+                            <div class="bg">
+                                <div class="justify-element-to-center">
+                                    <video src="./img/collaborate_desktop-0ea8065884936245.mp4" autoplay="true"
+                                        class="video"></video>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-or-video-content-load-hero-sec" id="Automate">
+                            <div class="bg">
+                                <div class="handle-next-to-automate">
+                                    <img src="./img/automate-1_desktop-f9925cc9978cb8fd.webp" alt="">
+                                    <img src="./img/automate-2_desktop-138626ce627b04bc.webp" alt=""
+                                        class="img-about-tab">
+                                    <img src="./img/automate-3_desktop-c03a42e5b01db37b.webp" alt=""
+                                        class="img-about-tab late">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="img-or-video-content-load-hero-sec" id="Secure">
+                            <div class="bg">
+                                <div class="handle-next-to-secure">
+                                    <img src="./img/secure-1_desktop-21e7c925525b6510.webp" alt="">
+                                    <img src="./img/secure-2_desktop-c68dfd01f679e77f.webp" alt=""
+                                        class="img-about-tab">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container-switch-btn-paragraph">
+                        <div class="container-btn-tabs">
+                            <div class="btns-tab-sec">
+                                <button class="tab-btn active-tab-btn" data-tab="Code">Code</button>
+                                <button class="tab-btn" data-tab="Plan">Plan</button>
+                                <button class="tab-btn" data-tab="Collaborate">Collaborate</button>
+                                <button class="tab-btn" data-tab="Automate">Automate</button>
+                                <button class="tab-btn" data-tab="Secure">Secure</button>
+                                <div class="circle-btn"></div>
+                            </div>
+                        </div>
+                        <div class="container-paragraph-about-tabs">
+                            <div class="about-tab-btns">
+                                <h4 class="about-tab-text active-about-tab-text" id="Code">Write, test, and fix code
+                                    quickly
+                                    with GitHub Copilot,
+                                    from simple boilerplate to
+                                    complex features.
+                                </h4>
+                                <h4 class="about-tab-text" id="Plan">Align your team from idea to launch with tools that
+                                    track work, visualize roadmaps, and
+                                    gather insights.
+                                </h4>
+                                <h4 class="about-tab-text" id="Collaborate">Enable your team to collaborate with agents
+                                    to
+                                    plan,
+                                    code, and test the next big thing.
+                                </h4>
+                                <h4 class="about-tab-text" id="Automate">Improve your software development process by
+                                    automating
+                                    builds, tests, and deployments
+                                    with CI/CD.
+                                </h4>
+                                <h4 class="about-tab-text" id="Secure">
+                                    Leverage tooling to detect, review, and fix vulnerabilities before they reach
+                                    production.
+                                </h4>
+                            </div>
+                            <div class=" mySwiperSlider container-slider">
+                                <div class="swiper-wrapper list-item-slider">
+                                    <div class="swiper-slide slide">
+                                        <h2>Mercedes-Benz</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>Spotify</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>Dulingo</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>Shopify</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>PHILIPS</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>Shopify</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>Ford</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>American Airlines</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>Infosys</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>vodafone</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>Ey</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>Mercado liber</h2>
+                                    </div>
+                                    <div class="swiper-slide slide">
+                                        <h2>SOCIETE GENERAL</h2>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </header>
+
+    <section class="container-grid-justify-accelerate-workflow">
+        <div class="grid-accelerate-workflow">
+            <div class="desc-accelerate">
+                <canvas class="icone-man-head"></canvas>
+                <h1>Accelerate your entire workflow</h1>
+                <h2>From your first line of code to final deployment, GitHub provides AI and automation tools to help
+                    you build and ship better software faster.
+                </h2>
+            </div>
+            <section class="sec-grid-items">
+                <div class="grid-item">
+                    <div class="bg-sec-grid">
+                        <video src="./img/github-copilot-agent-mode.mp4" autoplay></video>
+                    </div>
+                </div>
+                <div class="justify-grid-row">
+                    <div class="grid-item-below">
+                        <div class="item-ai-partner">
+                            <h2>Your AI partner everywhere. Copilot is ready to work with you at each step of the
+                                software
+                                development lifecycle.
+                            </h2>
+                            <a href="">
+                                <div class="navigate-item-wrapper">
+                                    <h2 class="issu-navigate-stylish">Explore GitHub Copilot</h2>
+                                    <i class="bi bi-arrow-right-short"></i>
+                                    <i class="bi bi-arrow-right" style="display: none;"></i>
+                                </div>
+                                <div class="underline-auto-create"></div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="grid-item-below">
+                        <div class="item-Duolingo-Gartner">
+                            <div class="parent-item-doulingo">
+                                <h2>Duolingo boosts developer speed by 25% with GitHub Copilot</h2>
+                                <a href="">
+                                    <div class="navigate-item-wrapper">
+                                        <h2 class="issu-navigate-stylish">Read customer story</h2>
+                                        <i class="bi bi-arrow-right-short"></i>
+                                        <i class="bi bi-arrow-right" style="display: none;"></i>
+                                    </div>
+                                    <div class="underline-auto-create"></div>
+                                </a>
+                            </div>
+                            <div class="parent-item-Gartner">
+                                <h2>2025 Gartner® Magic Quadrant™ for AI Code Assistants
+                                </h2>
+                                <a href="">
+                                    <div class="navigate-item-wrapper">
+                                        <h2 class="issu-navigate-stylish">Read industry report</h2>
+                                        <i class="bi bi-arrow-right-short"></i>
+                                        <i class="bi bi-arrow-right" style="display: none;"></i>
+                                    </div>
+                                    <div class="underline-auto-create"></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="line"></div>
+            </section>
+        </div>
+    </section>
+
+    <section class="container-accordion-menu-automate-path">
+        <div class="accordion-menu-automate-path">
+            <div class="justify-accordion">
+                <div class="accordion-menu-buttons">
+                    <div class="btn-accordion">
+                        <button class="btn" data-btnId="1">
+                            <h2>Automate your path to production</h2>
+                        </button>
+                        <div class="answer-sec">
+                            <h3>Ship faster with secure, reliable CI/CD.</h3>
+                            <a href="">
+                                <h4>Explore GitHub Actions</h4>
+                                <i class="bi bi-arrow-right-short"></i>
+                                <i class="bi bi-arrow-right" style="display: none;"></i>
+                            </a>
+                        </div>
+                        <div class="underline-auto-create-acc-item"></div>
+                    </div>
+                    <div class="btn-accordion">
+                        <button class="btn" data-btnId="2">
+                            <h2>Code instantly from anywhere</h2>
+                        </button>
+                        <div class="answer-sec">
+                            <h3>Launch a full, cloud-based development environment in seconds.</h3>
+                            <a href="">
+                                <h4>Explore GitHub Codespaces</h4>
+                                <i class="bi bi-arrow-right-short"></i>
+                                <i class="bi bi-arrow-right" style="display: none;"></i>
+                            </a>
+                        </div>
+                        <div class="underline-auto-create-acc-item"></div>
+                    </div>
+                    <div class="btn-accordion">
+                        <button class="btn" data-btnId="3">
+                            <h2>Keep momentum on the go</h2>
+                        </button>
+                        <div class="answer-sec">
+                            <h3>Manage projects and assign tasks to Copilot, all from your mobile device.</h3>
+                            <a href="">
+                                <h4>Explore GitHub Mobile</h4>
+                                <i class="bi bi-arrow-right-short"></i>
+                                <i class="bi bi-arrow-right" style="display: none;"></i>
+                            </a>
+                        </div>
+                        <div class="underline-auto-create-acc-item"></div>
+                    </div>
+                    <div class="btn-accordion">
+                        <button class="btn" data-btnId="4">
+                            <h2>Shape your toolchain</h2>
+                        </button>
+                        <div class="answer-sec">
+                            <h3>Extend your stack with apps, actions, and AI models.</h3>
+                            <a href="">
+                                <h4>Explore GitHub MarketPlace</h4>
+                                <i class="bi bi-arrow-right-short"></i>
+                                <i class="bi bi-arrow-right" style="display: none;"></i>
+                            </a>
+                        </div>
+                        <div class="underline-auto-create-acc-item"></div>
+                    </div>
+                </div>
+                <div class="accordion-menu-img">
+                    <img src="./img/accordion-1-ce487d44c0bf.webp" alt="" class="img-acc">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script type="module" src="script.js"></script>
+    <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+    <script type="text/javascript">
+        document.addEventListener('DOMContentLoaded', slider);
+        function slider() {
+            const swiper = new Swiper('.mySwiperSlider', {
+                speed: 5000,
+                easing: 'ease',
+                continuousScroll: true,
+                slidesPerView: 'auto',
+                spaceBetween: 20,
+                centeredSlides: false,
+                loop: true,
+                autoplay: {
+                    delay: 0,
+                    disableOnInteraction: false,
+                    pauseOnMouseEnter: true,
+                },
+
+                // ========== افکت‌های نرم ==========
+                effect: 'slide',
+
+                // ========== (Responsive) ==========
+                breakpoints: {
+                    0: {
+                        slidesPerView: 1.2,
+                        spaceBetween: 15,
+                    },
+                    480: {
+                        slidesPerView: 2,
+                        spaceBetween: 20,
+                    },
+                    768: {
+                        slidesPerView: 3,
+                        spaceBetween: 25,
+                    },
+                    1024: {
+                        slidesPerView: 4,
+                        spaceBetween: 30,
+                    },
+                    1280: {
+                        slidesPerView: 5,
+                        spaceBetween: 35,
+                    },
+                },
+            });
+        }
+        slider();
+    </script>
+</body>
+
+</html>
