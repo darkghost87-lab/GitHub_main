@@ -5,10 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
     loadTabItem();
     UnderlineItemWrapper();
     accordionMenu();
-    titleHero();
-    tabBtns();
     loadTitleAccelerate();
-    LoadAccordionElement();
+    loadContent();
 });
 
 function handelHeader() {
@@ -200,48 +198,9 @@ function handleMobileHeader() {
     });
 }
 
-function titleHero() {
-    const container = document.querySelector('.info-about-github');
-    animateLoad(container, 'load-title-hero');
-}
-
-function tabBtns() {
-    const container = document.querySelector('.btns-tab-sec');
-    animateLoad(container, 'load-tab-btns');
-}
-
 function loadTitleAccelerate() {
-    const container = document.querySelector('.desc-accelerate');
-    animateLoad(container, 'load-title-accelerate');
-    const leftSec = document.querySelector('.item-ai-partner');
-    animateLoad(leftSec, 'load-title-accelerate');
-    const rightSecTop = document.querySelector('.parent-item-doulingo');
-    animateLoad(rightSecTop, 'load-sec-right-douling');
-    const rightSecBottom = document.querySelector('.parent-item-Gartner');
-    animateLoad(rightSecBottom, 'load-sec-right-bottom');
     const infoText = document.querySelector('.desc-accelerate h2');
-    animateTypeStyleTitle(infoText);
-}
-
-function LoadAccordionElement() {
-    const container = document.querySelector('.accordion-menu-buttons');
-    animateLoad(container, 'load-title-accelerate');
-    const imgsLoad = document.querySelector('.accordion-menu-img');
-    animateLoad(imgsLoad, 'load-img-acc');
-}
-
-function animateLoad(container, classList) {
-    if (container) {
-        const observeItem = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    container.classList.add(classList);
-                    observeItem.unobserve(container);
-                }
-            });
-        });
-        observeItem.observe(container);
-    }
+     animateTypeStyleTitle(infoText);
 }
 
 function animateTypeStyleTitle(textItem) {
@@ -256,4 +215,13 @@ function animateTypeStyleTitle(textItem) {
         }
     }
     type();
+}
+
+function loadContent() {
+    AOS.init({
+        duration: 1000,
+        easing: 'ease-out-back',
+        once: false,        // ← این رو true کن! فقط یک‌بار اجرا بشه
+        offset: 120,
+    });
 }

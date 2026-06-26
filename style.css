@@ -833,7 +833,7 @@ body {
 
 /* =========== about java script  =============*/
 
-.load-title-hero {
+/* .load-title-hero {
     animation: loadTitleHero 0.5s ease forwards;
 }
 
@@ -897,7 +897,7 @@ body {
         visibility: hidden;
         opacity: 0;
     }
-}
+} */
 
 /* =========== responsibility =============== */
 @media (max-width:1200px) {

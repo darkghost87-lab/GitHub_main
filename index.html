@@ -10,6 +10,7 @@
     <!-- GSAP برای انیمیشن‌های نرم -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos/dist/aos.css">
 
 </head>
 
@@ -414,7 +415,7 @@
             </div>
         </section>
         <section class="hero-sec">
-            <div class="info-about-github">
+            <div class="info-about-github" data-aos="fade-down">
                 <div class="sec-information-github">
                     <h1>The future of building happens together</h1>
                     <h2>Tools and trends evolve, but collaboration endures. With GitHub, developers, agents, and code
@@ -479,7 +480,7 @@
                     </div>
                     <div class="container-switch-btn-paragraph">
                         <div class="container-btn-tabs">
-                            <div class="btns-tab-sec">
+                            <div class="btns-tab-sec" data-aos="fade-right">
                                 <button class="tab-btn active-tab-btn" data-tab="Code">Code</button>
                                 <button class="tab-btn" data-tab="Plan">Plan</button>
                                 <button class="tab-btn" data-tab="Collaborate">Collaborate</button>
@@ -567,7 +568,7 @@
 
     <section class="container-grid-justify-accelerate-workflow">
         <div class="grid-accelerate-workflow">
-            <div class="desc-accelerate">
+            <div class="desc-accelerate" data-aos="fade-left">
                 <canvas class="icone-man-head"></canvas>
                 <h1>Accelerate your entire workflow</h1>
                 <h2>From your first line of code to final deployment, GitHub provides AI and automation tools to help
@@ -582,7 +583,7 @@
                 </div>
                 <div class="justify-grid-row">
                     <div class="grid-item-below">
-                        <div class="item-ai-partner">
+                        <div class="item-ai-partner" data-aos="fade-right">
                             <h2>Your AI partner everywhere. Copilot is ready to work with you at each step of the
                                 software
                                 development lifecycle.
@@ -599,7 +600,7 @@
                     </div>
                     <div class="grid-item-below">
                         <div class="item-Duolingo-Gartner">
-                            <div class="parent-item-doulingo">
+                            <div class="parent-item-doulingo" data-aos="fade-down">
                                 <h2>Duolingo boosts developer speed by 25% with GitHub Copilot</h2>
                                 <a href="">
                                     <div class="navigate-item-wrapper">
@@ -610,7 +611,7 @@
                                     <div class="underline-auto-create"></div>
                                 </a>
                             </div>
-                            <div class="parent-item-Gartner">
+                            <div class="parent-item-Gartner" data-aos="fade-up">
                                 <h2>2025 Gartner® Magic Quadrant™ for AI Code Assistants
                                 </h2>
                                 <a href="">
@@ -633,7 +634,7 @@
     <section class="container-accordion-menu-automate-path">
         <div class="accordion-menu-automate-path">
             <div class="justify-accordion">
-                <div class="accordion-menu-buttons">
+                <div class="accordion-menu-buttons" data-aos="fade-right">
                     <div class="btn-accordion">
                         <button class="btn" data-btnId="1">
                             <h2>Automate your path to production</h2>
@@ -691,14 +692,14 @@
                         <div class="underline-auto-create-acc-item"></div>
                     </div>
                 </div>
-                <div class="accordion-menu-img">
+                <div class="accordion-menu-img" data-aos="fade-left">
                     <img src="./img/accordion-1-ce487d44c0bf.webp" alt="" class="img-acc">
                 </div>
             </div>
         </div>
     </section>
 
-    <script type="module" src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos/dist/aos.js"></script>
     <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
     <script type="text/javascript">
         document.addEventListener('DOMContentLoaded', slider);
@@ -747,6 +748,8 @@
         }
         slider();
     </script>
+    <script type="module" src="script.js"></script>
+
 </body>
 
 </html>
